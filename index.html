@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Notes App</title><link rel="icon" href="assets/icons/favicon.svg"/><link rel="stylesheet" href="styles/style.css"/>
+<style>.grid{display:grid;grid-template-columns:1fr 1.4fr;gap:12px}.note{background:#0f172a;border:1px solid var(--border);border-radius:12px;padding:10px}.list{display:grid;gap:8px;max-height:420px;overflow:auto}.item{padding:10px;border:1px solid var(--border);border-radius:10px;background:#0f172a;cursor:pointer}</style></head>
+<body><div class="container"><div class="top"><div class="title">Notes</div><button id="new" class="btn">New</button></div><div class="panel grid">
+<div><input id="search" class="input" placeholder="Search notes..."/><div id="list" class="list" style="margin-top:10px"></div></div>
+<div class="note"><input id="title" class="input" placeholder="Title"/><textarea id="body" rows="10" style="margin-top:10px" class="input" placeholder="Write here..."></textarea>
+<div class="row" style="margin-top:10px"><button id="save" class="btn">Save</button><button id="del" class="btn">Delete</button></div><div id="status" class="small" style="margin-top:8px"></div></div></div></div>
+<footer class="footer">© Notes</footer><script src="js/main.js"></script></body></html>
